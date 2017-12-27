@@ -14,12 +14,12 @@ Quý khách hàng có nhu cầu mua tấm alu trong nhà PET hoặc alu ngoài t
 Tại TPHCM
 Địa chỉ 1: 809 Quốc Lộ 13, P.Hiệp Bình Phước, Quận Thủ Đức, HCM.
 Điện thoại: (+84) 08. 6284 9636 - Mobile: 0933 856 886 
-Email: sbgroup.vn@gmail.com
+
 
 Tại Hà Nội
 Địa chỉ : 27A Phố Thịnh Liệt, P. Thịnh Liệt, Q. Hoàng Mai, TP. Hà Nội, Vietnam
 Điện thoại: 0965 211 399 - 0979 960 999 
-Email: sbgroup.vn@gmail.com
+
 
 Cửa hàng TOP3 -THỦ DẦU MỘT
 Địa chỉ : 436 Đại Lộ Bình Dương, Thành Phố Thủ Dầu Một, Bình Dương
